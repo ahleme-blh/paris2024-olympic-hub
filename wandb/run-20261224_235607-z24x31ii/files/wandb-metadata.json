@@ -1,0 +1,36 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "CPython 3.13.14",
+  "startedAt": "2026-12-24T22:56:07.885071Z",
+  "args": [
+    "--sweep",
+    "--count",
+    "10"
+  ],
+  "program": "C:\\Users\\WINDOWS\\OneDrive\\Desktop\\olympic_app\\train.py",
+  "codePath": "train.py",
+  "codePathLocal": "train.py",
+  "git": {
+    "remote": "https://github.com/ahleme-blh/paris2024-olympic-hub.git",
+    "commit": "1e856c4e8f9d770d679e8c07828174db273623c9"
+  },
+  "email": "ahlemebelhocine8@gmail.com",
+  "root": "C:\\Users\\WINDOWS\\OneDrive\\Desktop\\olympic_app",
+  "host": "ahleme",
+  "executable": "C:\\Users\\WINDOWS\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "cpu_count": 4,
+  "cpu_count_logical": 8,
+  "disk": {
+    "/": {
+      "total": "510704742400",
+      "used": "252667273216"
+    }
+  },
+  "memory": {
+    "total": "16981118976"
+  },
+  "cpu": {
+    "model": "Intel(R) Core(TM) i7-8665U CPU @ 1.90GHz"
+  },
+  "writerId": "01a2aa44-d6fa-7035-a9af-41e727365b37"
+}

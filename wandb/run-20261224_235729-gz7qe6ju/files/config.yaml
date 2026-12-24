@@ -1,0 +1,61 @@
+_wandb:
+    value:
+        cli_version: 0.31.3
+        e:
+            01a2aa46-1669-7879-8ddc-7a55280816da:
+                args:
+                    - --sweep
+                    - --count
+                    - "10"
+                codePath: train.py
+                codePathLocal: train.py
+                cpu:
+                    model: Intel(R) Core(TM) i7-8665U CPU @ 1.90GHz
+                cpu_count: 4
+                cpu_count_logical: 8
+                disk:
+                    /:
+                        total: "510704742400"
+                        used: "252680749056"
+                email: ahlemebelhocine8@gmail.com
+                executable: C:\Users\WINDOWS\AppData\Local\Programs\Python\Python313\python.exe
+                git:
+                    commit: 1e856c4e8f9d770d679e8c07828174db273623c9
+                    remote: https://github.com/ahleme-blh/paris2024-olympic-hub.git
+                host: ahleme
+                memory:
+                    total: "16981118976"
+                os: Windows-11-10.0.26300-SP0
+                program: C:\Users\WINDOWS\OneDrive\Desktop\olympic_app\train.py
+                python: CPython 3.13.14
+                root: C:\Users\WINDOWS\OneDrive\Desktop\olympic_app
+                startedAt: "2026-12-24T22:57:29.630677Z"
+                writerId: 01a2aa46-1669-7879-8ddc-7a55280816da
+        m: []
+        python_version: 3.13.14
+        t:
+            "1":
+                - 5
+                - 6
+                - 53
+            "2":
+                - 5
+                - 6
+                - 53
+            "3":
+                - 2
+                - 14
+            "4": 3.13.14
+            "5": 0.31.3
+            "8":
+                - 3
+            "12": 0.31.3
+            "13": windows-amd64
+max_depth:
+    value: 5
+max_features:
+    value: 0.6
+min_samples_leaf:
+    value: 1
+n_estimators:
+    value: 300

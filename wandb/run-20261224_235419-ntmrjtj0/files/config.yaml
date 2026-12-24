@@ -1,0 +1,82 @@
+_wandb:
+    value:
+        cli_version: 0.31.3
+        e:
+            01a2aa43-2f3b-762b-9287-7c48056e2a8b:
+                codePath: train.py
+                codePathLocal: train.py
+                email: ahlemebelhocine8@gmail.com
+                executable: C:\Users\WINDOWS\AppData\Local\Programs\Python\Python313\python.exe
+                git:
+                    commit: 1e856c4e8f9d770d679e8c07828174db273623c9
+                    remote: https://github.com/ahleme-blh/paris2024-olympic-hub.git
+                host: ahleme
+                os: Windows-11-10.0.26300-SP0
+                program: C:\Users\WINDOWS\OneDrive\Desktop\olympic_app\train.py
+                python: CPython 3.13.14
+                root: C:\Users\WINDOWS\OneDrive\Desktop\olympic_app
+                startedAt: "2026-12-24T22:54:19.428512Z"
+                writerId: 01a2aa43-2f3b-762b-9287-7c48056e2a8b
+        m: []
+        python_version: 3.13.14
+        t:
+            "1":
+                - 5
+                - 6
+                - 53
+            "2":
+                - 5
+                - 6
+                - 53
+            "3":
+                - 2
+                - 13
+                - 16
+                - 78
+            "4": 3.13.14
+            "5": 0.31.3
+            "8":
+                - 3
+            "10":
+                - 20
+            "12": 0.31.3
+            "13": windows-amd64
+        visualize:
+            reel_vs_prediction:
+                panel_config:
+                    fieldSettings:
+                        x: reel
+                        "y": prediction
+                    panelDefId: wandb/scatter/v0
+                    stringSettings:
+                        title: 'XGBoost: reel vs predit'
+                    transform:
+                        name: tableWithLeafColNames
+                    userQuery:
+                        queryFields:
+                            - args:
+                                - name: runSets
+                                  value: ${runSets}
+                              fields:
+                                - fields: []
+                                  name: id
+                                - fields: []
+                                  name: name
+                                - fields: []
+                                  name: _defaultColorIndex
+                                - args:
+                                    - name: tableKey
+                                      value: reel_vs_prediction_table
+                                  fields: []
+                                  name: summaryTable
+                              name: runSets
+                panel_type: Vega2
+features:
+    value:
+        - n_athletes
+        - n_sports
+        - pct_female
+        - age_mean
+        - pct_team_sports
+model:
+    value: XGBoost
