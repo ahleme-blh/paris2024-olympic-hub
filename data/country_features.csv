@@ -1,0 +1,207 @@
+noc,n_athletes,n_sports,pct_female,age_mean,pct_team_sports,country,gold,silver,bronze,medals,any_medal,country_long,continent,iso3
+AFG,6,4,0.5,25.67,0.0,Afghanistan,0,0,0,0,0,Afghanistan,Asia,AFG
+AIN,32,10,0.531,25.14,0.062,AIN,1,3,1,5,1,AIN,Neutral/Refugee,
+ALB,8,4,0.375,28.9,0.0,Albania,0,0,2,2,1,Albania,Europe,ALB
+ALG,46,15,0.413,27.06,0.043,Algeria,2,0,1,3,1,Algeria,Africa,DZA
+AND,2,2,0.5,24.65,0.0,Andorra,0,0,0,0,0,Andorra,Europe,AND
+ANG,25,7,0.68,26.95,0.64,Angola,0,0,0,0,0,Angola,Africa,AGO
+ANT,5,3,0.4,22.28,0.0,Antigua and Barbuda,0,0,0,0,0,Antigua and Barbuda,North America,ATG
+ARG,143,25,0.231,27.81,0.685,Argentina,1,1,1,3,1,Argentina,South America,ARG
+ARM,15,7,0.133,27.1,0.0,Armenia,0,3,1,4,1,Armenia,Asia,ARM
+ARU,6,4,0.333,28.33,0.0,Aruba,0,0,0,0,0,Aruba,North America,ABW
+ASA,2,2,0.5,21.9,0.0,American Samoa,0,0,0,0,0,American Samoa,Oceania,ASM
+AUS,475,42,0.558,27.02,0.371,Australia,18,19,16,53,1,Australia,Oceania,AUS
+AUT,84,25,0.44,29.98,0.06,Austria,2,0,3,5,1,Austria,Europe,AUT
+AZE,48,15,0.417,27.35,0.104,Azerbaijan,2,2,3,7,1,Azerbaijan,Asia,AZE
+BAH,19,2,0.421,24.66,0.0,Bahamas,0,0,0,0,0,Bahamas,North America,BHS
+BAN,5,4,0.2,23.86,0.0,Bangladesh,0,0,0,0,0,Bangladesh,Asia,BGD
+BAR,4,3,0.5,27.35,0.0,Barbados,0,0,0,0,0,Barbados,North America,BRB
+BDI,7,3,0.429,22.74,0.0,Burundi,0,0,0,0,0,Burundi,Africa,BDI
+BEL,177,24,0.497,28.09,0.299,Belgium,3,1,6,10,1,Belgium,Europe,BEL
+BEN,5,3,0.4,26.1,0.0,Benin,0,0,0,0,0,Benin,Africa,BEN
+BER,8,5,0.5,26.82,0.125,Bermuda,0,0,0,0,0,Bermuda,North America,BMU
+BHU,3,3,0.333,25.4,0.0,Bhutan,0,0,0,0,0,Bhutan,Asia,BTN
+BIH,5,3,0.6,25.9,0.0,Bosnia & Herzegovina,0,0,0,0,0,Bosnia and Herzegovina,Europe,BIH
+BIZ,1,1,0.0,31.3,0.0,Belize,0,0,0,0,0,Belize,North America,BLZ
+BOL,4,2,0.5,26.75,0.0,Bolivia,0,0,0,0,0,Bolivia,South America,BOL
+BOT,14,2,0.143,24.69,0.0,Botswana,1,1,0,2,1,Botswana,Africa,BWA
+BRA,290,37,0.566,28.21,0.348,Brazil,3,7,10,20,1,Brazil,South America,BRA
+BRN,14,5,0.571,27.41,0.0,Bahrain,2,1,1,4,1,Bahrain,Asia,BHR
+BRU,3,2,0.333,20.3,0.0,Brunei Darussalam,0,0,0,0,0,Brunei Darussalam,Asia,BRN
+BUL,46,16,0.543,25.41,0.043,Bulgaria,3,1,3,7,1,Bulgaria,Europe,BGR
+BUR,8,5,0.375,25.41,0.0,Burkina Faso,0,0,0,0,0,Burkina Faso,Africa,BFA
+CAF,4,3,0.5,23.7,0.0,Centr Afric Re,0,0,0,0,0,Central African Republic,Africa,CAF
+CAM,3,2,0.333,24.33,0.0,Cambodia,0,0,0,0,0,Cambodia,Asia,KHM
+CAN,332,40,0.611,27.27,0.313,Canada,9,7,11,27,1,Canada,North America,CAN
+CAY,4,3,0.5,19.85,0.0,Cayman Islands,0,0,0,0,0,Cayman Islands,North America,CYM
+CGO,4,3,0.5,28.55,0.0,Congo,0,0,0,0,0,Congo,Africa,COG
+CHA,3,3,0.333,33.27,0.0,Chad,0,0,0,0,0,Chad,Africa,TCD
+CHI,48,22,0.375,28.93,0.125,Chile,1,1,0,2,1,Chile,South America,CHL
+CHN,398,42,0.663,25.5,0.234,China,40,27,24,91,1,People's Republic of China,Asia,CHN
+CIV,13,4,0.692,28.76,0.0,Côte d'Ivoire,0,0,1,1,1,Côte d'Ivoire,Africa,CIV
+CMR,6,4,0.667,28.47,0.0,Cameroon,0,0,0,0,0,Cameroon,Africa,CMR
+COD,6,4,0.5,23.32,0.0,DR Congo,0,0,0,0,0,Democratic Republic of the Congo,Africa,COD
+COK,2,2,0.5,23.8,0.0,Cook Islands,0,0,0,0,0,Cook Islands,Oceania,COK
+COL,88,24,0.58,27.77,0.216,Colombia,0,3,1,4,1,Colombia,South America,COL
+COM,4,3,0.25,24.58,0.0,Comoros,0,0,0,0,0,Comoros,Africa,COM
+CPV,7,5,0.429,27.2,0.0,Cabo Verde,0,0,1,1,1,Cabo Verde,Africa,CPV
+CRC,6,5,0.5,25.52,0.0,Costa Rica,0,0,0,0,0,Costa Rica,North America,CRI
+CRO,73,16,0.205,29.43,0.438,Croatia,2,2,3,7,1,Croatia,Europe,HRV
+CUB,61,16,0.443,27.71,0.066,Cuba,2,1,6,9,1,Cuba,North America,CUB
+CYP,15,9,0.6,26.95,0.0,Cyprus,0,1,0,1,1,Cyprus,Asia,CYP
+CZE,111,27,0.441,27.22,0.09,Czechia,3,0,2,5,1,Czechia,Europe,CZE
+DEN,131,23,0.565,27.94,0.374,Denmark,2,2,5,9,1,Denmark,Europe,DNK
+DJI,7,3,0.286,25.04,0.0,Djibouti,0,0,0,0,0,Djibouti,Africa,DJI
+DMA,4,2,0.5,23.42,0.0,Dominica,1,0,0,1,1,Dominica,North America,DMA
+DOM,59,13,0.424,26.19,0.525,Dominican Republic,1,0,2,3,1,Dominican Republic,North America,DOM
+ECU,40,14,0.6,29.76,0.0,Ecuador,1,2,2,5,1,Ecuador,South America,ECU
+EGY,157,26,0.344,25.67,0.331,Egypt,1,1,1,3,1,Egypt,Africa,EGY
+EOR,37,13,0.351,27.39,0.0,EOR,0,0,1,1,1,Refugee Olympic Team,Neutral/Refugee,
+ERI,11,3,0.273,24.12,0.0,Eritrea,0,0,0,0,0,Eritrea,Africa,ERI
+ESA,8,7,0.125,28.2,0.0,El Salvador,0,0,0,0,0,El Salvador,North America,SLV
+ESP,401,38,0.504,27.49,0.449,Spain,5,4,9,18,1,Spain,Europe,ESP
+EST,24,14,0.333,29.79,0.167,Estonia,0,0,0,0,0,Estonia,Europe,EST
+ETH,33,2,0.515,24.61,0.0,Ethiopia,1,3,0,4,1,Ethiopia,Africa,ETH
+FIJ,36,7,0.472,26.21,0.75,Fiji,0,1,0,1,1,Fiji,Oceania,FJI
+FIN,57,14,0.596,29.02,0.0,Finland,0,0,0,0,0,Finland,Europe,FIN
+FRA,601,45,0.491,27.37,0.396,France,16,26,22,64,1,France,Europe,FRA
+FSM,3,2,0.333,26.87,0.0,Micronesia,0,0,0,0,0,Federated States of Micronesia,Oceania,FSM
+GAB,5,4,0.6,25.0,0.0,Gabon,0,0,0,0,0,Gabon,Africa,GAB
+GAM,7,4,0.429,24.6,0.0,Gambia,0,0,0,0,0,Gambia,Africa,GMB
+GBR,343,32,0.519,27.58,0.262,Great Britain,14,22,29,65,1,Great Britain,Europe,GBR
+GBS,6,5,0.0,29.45,0.0,Guinea-Bissau,0,0,0,0,0,Guinea-Bissau,Africa,GNB
+GEO,28,9,0.25,27.59,0.0,Georgia,3,3,1,7,1,Georgia,Asia,GEO
+GEQ,3,2,0.333,22.9,0.0,Equatorial Guinea,0,0,0,0,0,Equatorial Guinea,Africa,GNQ
+GER,457,40,0.492,27.33,0.348,Germany,12,13,8,33,1,Germany,Europe,DEU
+GHA,9,2,0.222,24.24,0.0,Ghana,0,0,0,0,0,Ghana,Africa,GHA
+GRE,100,17,0.41,27.31,0.45,Greece,1,1,6,8,1,Greece,Europe,GRC
+GRN,6,2,0.333,25.35,0.0,Grenada,0,0,2,2,1,Grenada,North America,GRD
+GUA,16,7,0.375,28.96,0.0,Guatemala,1,0,1,2,1,Guatemala,North America,GTM
+GUI,25,5,0.2,22.64,0.76,Guinea,0,0,0,0,0,Guinea,Africa,GIN
+GUM,8,6,0.875,27.4,0.0,Guam,0,0,0,0,0,Guam,Oceania,GUM
+GUY,5,3,0.6,24.26,0.0,Guyana,0,0,0,0,0,Guyana,South America,GUY
+HAI,7,5,0.429,24.26,0.0,Haiti,0,0,0,0,0,Haiti,North America,HTI
+HKG,34,12,0.529,26.8,0.029,"Hong Kong, China",2,0,2,4,1,"Hong Kong, China",Asia,HKG
+HON,4,3,0.25,28.65,0.0,Honduras,0,0,0,0,0,Honduras,North America,HND
+HUN,177,22,0.48,26.8,0.345,Hungary,6,7,6,19,1,Hungary,Europe,HUN
+INA,29,12,0.448,25.99,0.034,Indonesia,2,0,1,3,1,Indonesia,Asia,IDN
+IND,112,16,0.411,26.86,0.152,India,0,1,5,6,1,India,Asia,IND
+IRI,41,14,0.268,26.34,0.073,IR Iran,3,6,3,12,1,Islamic Republic of Iran,Asia,IRN
+IRL,143,17,0.483,27.57,0.427,Ireland,4,0,3,7,1,Ireland,Europe,IRL
+IRQ,23,5,0.0,23.23,0.826,Iraq,0,0,0,0,0,Iraq,Asia,IRQ
+ISL,5,4,0.6,30.94,0.0,Iceland,0,0,0,0,0,Iceland,Europe,ISL
+ISR,89,20,0.371,24.67,0.213,Israel,1,5,1,7,1,Israel,Asia,ISR
+ISV,5,4,0.2,22.94,0.0,"Virgin Islands, US",0,0,0,0,0,"Virgin Islands, US",North America,VIR
+ITA,397,37,0.484,27.0,0.232,Italy,12,13,15,40,1,Italy,Europe,ITA
+IVB,4,2,0.25,23.45,0.0,"Virgin Islands, B",0,0,0,0,0,"Virgin Islands, British",North America,VGB
+JAM,65,4,0.492,26.38,0.0,Jamaica,1,3,2,6,1,Jamaica,North America,JAM
+JOR,12,6,0.25,26.8,0.0,Jordan,0,1,0,1,1,Jordan,Asia,JOR
+JPN,431,41,0.466,26.4,0.392,Japan,20,12,13,45,1,Japan,Asia,JPN
+KAZ,79,23,0.316,26.62,0.013,Kazakhstan,1,3,3,7,1,Kazakhstan,Asia,KAZ
+KEN,74,6,0.459,26.92,0.351,Kenya,4,2,5,11,1,Kenya,Africa,KEN
+KGZ,16,5,0.312,27.09,0.0,Kyrgyzstan,0,2,4,6,1,Kyrgyzstan,Asia,KGZ
+KIR,3,3,0.333,17.4,0.0,Kiribati,0,0,0,0,0,Kiribati,Oceania,KIR
+KOR,147,23,0.551,26.37,0.116,Korea,13,9,10,32,1,Republic of Korea,Asia,KOR
+KOS,9,4,0.778,25.77,0.0,Kosovo,0,1,1,2,1,Kosovo,Europe,XKX
+KSA,8,4,0.25,27.38,0.0,Saudi Arabia,0,0,0,0,0,Saudi Arabia,Asia,SAU
+KUW,9,6,0.444,29.96,0.111,Kuwait,0,0,0,0,0,Kuwait,Asia,KWT
+LAO,4,3,0.75,22.2,0.0,Lao PDR,0,0,0,0,0,Lao People's Democratic Republic,Asia,LAO
+LAT,29,14,0.448,26.96,0.207,Latvia,0,0,0,0,0,Latvia,Europe,LVA
+LBA,6,5,0.167,21.22,0.167,Libya,0,0,0,0,0,Libya,Africa,LBY
+LBN,9,7,0.444,28.11,0.0,Lebanon,0,0,0,0,0,Lebanon,Asia,LBN
+LBR,8,1,0.375,25.89,0.0,Liberia,0,0,0,0,0,Liberia,Africa,LBR
+LCA,4,3,0.25,23.1,0.0,Saint Lucia,1,1,0,2,1,Saint Lucia,North America,LCA
+LES,3,2,0.667,28.0,0.0,Lesotho,0,0,0,0,0,Lesotho,Africa,LSO
+LIE,1,1,0.0,20.4,0.0,Liechtenstein,0,0,0,0,0,Liechtenstein,Europe,LIE
+LTU,51,14,0.471,28.93,0.275,Lithuania,0,2,2,4,1,Lithuania,Europe,LTU
+LUX,13,7,0.462,31.09,0.0,Luxembourg,0,0,0,0,0,Luxembourg,Europe,LUX
+MAD,7,5,0.571,22.9,0.0,Madagascar,0,0,0,0,0,Madagascar,Africa,MDG
+MAR,61,21,0.295,26.27,0.361,Morocco,1,0,1,2,1,Morocco,Africa,MAR
+MAS,26,11,0.5,25.12,0.0,Malaysia,0,0,2,2,1,Malaysia,Asia,MYS
+MAW,3,2,0.667,26.13,0.0,Malawi,0,0,0,0,0,Malawi,Africa,MWI
+MDA,26,10,0.462,26.4,0.0,Republic of Moldova,0,1,3,4,1,Republic of Moldova,Europe,MDA
+MDV,5,4,0.6,21.26,0.0,Maldives,0,0,0,0,0,Maldives,Asia,MDV
+MEX,108,29,0.583,27.08,0.028,Mexico,0,3,2,5,1,Mexico,North America,MEX
+MGL,32,9,0.562,26.75,0.0,Mongolia,0,1,0,1,1,Mongolia,Asia,MNG
+MHL,4,3,0.5,23.88,0.0,Marshall Islands,0,0,0,0,0,Marshall Islands,Oceania,MHL
+MKD,6,6,0.333,23.2,0.0,North Macedonia,0,0,0,0,0,North Macedonia,Europe,MKD
+MLI,24,5,0.083,22.76,0.792,Mali,0,0,0,0,0,Mali,Africa,MLI
+MLT,5,4,0.4,22.8,0.0,Malta,0,0,0,0,0,Malta,Europe,MLT
+MNE,19,6,0.158,25.83,0.684,Montenegro,0,0,0,0,0,Montenegro,Europe,MNE
+MON,6,6,0.5,26.53,0.167,Monaco,0,0,0,0,0,Monaco,Europe,MCO
+MOZ,7,5,0.571,24.57,0.0,Mozambique,0,0,0,0,0,Mozambique,Africa,MOZ
+MRI,12,7,0.417,26.93,0.0,Mauritius,0,0,0,0,0,Mauritius,Africa,MUS
+MTN,2,2,0.5,23.15,0.0,Mauritania,0,0,0,0,0,Mauritania,Africa,MRT
+MYA,2,2,0.5,20.6,0.0,Myanmar,0,0,0,0,0,Myanmar,Asia,MMR
+NAM,4,4,0.5,31.18,0.0,Namibia,0,0,0,0,0,Namibia,Africa,NAM
+NCA,7,6,0.857,24.11,0.143,Nicaragua,0,0,0,0,0,Nicaragua,North America,NIC
+NED,290,32,0.593,27.86,0.417,Netherlands,15,7,12,34,1,Netherlands,Europe,NLD
+NEP,7,6,0.571,23.47,0.0,Nepal,0,0,0,0,0,Nepal,Asia,NPL
+NGR,86,12,0.733,25.58,0.349,Nigeria,0,0,0,0,0,Nigeria,Africa,NGA
+NIG,7,5,0.286,22.69,0.0,Niger,0,0,0,0,0,Niger,Africa,NER
+NOR,109,21,0.486,28.54,0.394,Norway,4,1,3,8,1,Norway,Europe,NOR
+NRU,1,1,0.0,23.2,0.0,Nauru,0,0,0,0,0,Nauru,Oceania,NRU
+NZL,208,27,0.486,26.95,0.5,New Zealand,10,7,3,20,1,New Zealand,Oceania,NZL
+OMA,4,3,0.25,28.4,0.0,Oman,0,0,0,0,0,Oman,Asia,OMN
+PAK,7,3,0.429,24.99,0.0,Pakistan,1,0,0,1,1,Pakistan,Asia,PAK
+PAN,8,6,0.625,26.4,0.0,Panama,0,1,0,1,1,Panama,North America,PAN
+PAR,29,7,0.207,24.69,0.793,Paraguay,0,0,0,0,0,Paraguay,South America,PRY
+PER,26,10,0.654,27.63,0.115,Peru,0,0,1,1,1,Peru,South America,PER
+PHI,22,9,0.682,25.66,0.045,Philippines,2,0,2,4,1,Philippines,Asia,PHL
+PLE,8,6,0.25,26.85,0.0,Palestine,0,0,0,0,0,Palestine,Asia,PSE
+PLW,3,2,0.667,18.53,0.0,Palau,0,0,0,0,0,Palau,Oceania,PLW
+PNG,7,5,0.286,27.04,0.0,Papua New Guinea,0,0,0,0,0,Papua New Guinea,Oceania,PNG
+POL,226,28,0.549,28.07,0.168,Poland,1,4,5,10,1,Poland,Europe,POL
+POR,75,19,0.493,29.38,0.0,Portugal,1,2,1,4,1,Portugal,Europe,PRT
+PRK,14,7,0.714,23.29,0.0,DPR Korea,0,2,4,6,1,Democratic People's Republic of Korea,Asia,PRK
+PUR,51,13,0.471,27.72,0.471,Puerto Rico,0,0,2,2,1,Puerto Rico,North America,PRI
+QAT,13,5,0.077,28.35,0.154,Qatar,0,0,1,1,1,Qatar,Asia,QAT
+ROU,96,18,0.49,26.47,0.5,Romania,3,4,2,9,1,Romania,Europe,ROU
+RSA,141,24,0.447,27.45,0.44,South Africa,1,3,2,6,1,South Africa,Africa,ZAF
+RWA,7,4,0.571,26.76,0.0,Rwanda,0,0,0,0,0,Rwanda,Africa,RWA
+SAM,24,9,0.167,27.3,0.5,Samoa,0,0,0,0,0,Samoa,Oceania,WSM
+SEN,11,8,0.364,27.45,0.0,Senegal,0,0,0,0,0,Senegal,Africa,SEN
+SEY,3,2,0.333,24.1,0.0,Seychelles,0,0,0,0,0,Seychelles,Africa,SYC
+SGP,23,11,0.696,25.17,0.043,Singapore,0,0,1,1,1,Singapore,Asia,SGP
+SKN,3,2,0.333,20.07,0.0,St Kitts and Nevis,0,0,0,0,0,Saint Kitts and Nevis,North America,KNA
+SLE,4,3,0.75,21.52,0.0,Sierra Leone,0,0,0,0,0,Sierra Leone,Africa,SLE
+SLO,95,17,0.495,28.6,0.495,Slovenia,2,1,0,3,1,Slovenia,Europe,SVN
+SMR,5,5,0.6,25.76,0.0,San Marino,0,0,0,0,0,San Marino,Europe,SMR
+SOL,2,2,1.0,23.65,0.0,Solomon Islands,0,0,0,0,0,Solomon Islands,Oceania,SLB
+SOM,1,1,0.0,26.1,0.0,Somalia,0,0,0,0,0,Somalia,Africa,SOM
+SRB,114,16,0.386,28.81,0.614,Serbia,3,1,1,5,1,Serbia,Europe,SRB
+SRI,6,3,0.5,24.92,0.0,Sri Lanka,0,0,0,0,0,Sri Lanka,Asia,LKA
+SSD,14,2,0.071,26.79,0.857,South Sudan,0,0,0,0,0,South Sudan,Africa,SSD
+STP,3,3,0.667,24.23,0.0,Sao Tome & Principe,0,0,0,0,0,Sao Tome and Principe,Africa,STP
+SUD,4,3,0.25,22.05,0.25,Sudan,0,0,0,0,0,Sudan,Africa,SDN
+SUI,137,22,0.482,27.03,0.153,Switzerland,1,2,5,8,1,Switzerland,Europe,CHE
+SUR,5,4,0.2,25.1,0.0,Suriname,0,0,0,0,0,Suriname,South America,SUR
+SVK,28,13,0.5,28.08,0.0,Slovakia,0,0,1,1,1,Slovakia,Europe,SVK
+SWE,125,21,0.528,28.86,0.28,Sweden,4,4,3,11,1,Sweden,Europe,SWE
+SWZ,3,2,0.333,23.57,0.0,Eswatini,0,0,0,0,0,Eswatini,Africa,SWZ
+SYR,6,6,0.167,24.9,0.0,Syria,0,0,0,0,0,Syrian Arab Republic,Asia,SYR
+TAN,7,3,0.429,27.84,0.0,Tanzania,0,0,0,0,0,United Republic of Tanzania,Africa,TZA
+TGA,4,3,0.5,21.88,0.0,Tonga,0,0,0,0,0,Tonga,Oceania,TON
+THA,52,18,0.538,25.73,0.019,Thailand,1,3,2,6,1,Thailand,Asia,THA
+TJK,14,6,0.214,26.18,0.0,Tajikistan,0,0,3,3,1,Tajikistan,Asia,TJK
+TKM,6,4,0.5,23.73,0.0,Turkmenistan,0,0,0,0,0,Turkmenistan,Asia,TKM
+TLS,4,3,0.5,23.45,0.0,Timor-Leste,0,0,0,0,0,Democratic Republic of Timor-Leste,Asia,TLS
+TOG,5,4,0.6,24.68,0.2,Togo,0,0,0,0,0,Togo,Africa,TGO
+TPE,60,17,0.567,27.82,0.0,Chinese Taipei,2,0,5,7,1,Chinese Taipei,Asia,TWN
+TTO,17,3,0.412,25.15,0.0,Trinidad and Tobago,0,0,0,0,0,Trinidad and Tobago,North America,TTO
+TUN,26,15,0.538,26.72,0.115,Tunisia,1,1,1,3,1,Tunisia,Africa,TUN
+TUR,101,19,0.535,26.66,0.139,Türkiye,0,3,5,8,1,Türkiye,Asia,TUR
+TUV,2,1,0.5,22.7,0.0,Tuvalu,0,0,0,0,0,Tuvalu,Oceania,TUV
+UAE,13,5,0.308,25.79,0.0,UA Emirates,0,0,0,0,0,United Arab Emirates,Asia,ARE
+UGA,25,4,0.52,26.02,0.04,Uganda,1,1,0,2,1,Uganda,Africa,UGA
+UKR,141,25,0.489,26.72,0.17,Ukraine,3,5,4,12,1,Ukraine,Europe,UKR
+URU,27,9,0.148,25.55,0.556,Uruguay,0,0,0,0,0,Uruguay,South America,URY
+USA,619,44,0.53,27.06,0.347,United States,40,44,42,126,1,United States of America,North America,USA
+UZB,88,17,0.352,24.6,0.273,Uzbekistan,8,2,3,13,1,Uzbekistan,Asia,UZB
+VAN,6,5,0.667,24.2,0.0,Vanuatu,0,0,0,0,0,Vanuatu,Oceania,VUT
+VEN,31,10,0.452,30.17,0.0,Venezuela,0,0,0,0,0,Venezuela,South America,VEN
+VIE,16,11,0.75,25.83,0.062,Vietnam,0,0,0,0,0,Vietnam,Asia,VNM
+VIN,4,2,0.5,21.42,0.0,StVincent&Grenadines,0,0,0,0,0,St Vincent and the Grenadines,North America,VCT
+YEM,4,4,0.25,23.55,0.0,Yemen,0,0,0,0,0,Yemen,Asia,YEM
+ZAM,31,5,0.71,24.52,0.645,Zambia,0,0,1,1,1,Zambia,Africa,ZMB
+ZIM,7,3,0.286,27.71,0.143,Zimbabwe,0,0,0,0,0,Zimbabwe,Africa,ZWE
