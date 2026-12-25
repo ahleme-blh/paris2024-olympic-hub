@@ -17,4 +17,4 @@ with gr.Blocks(title="Paris 2024 Olympic Hub") as demo:
         demo.load(fn, filters, outs)
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.launch(share=True)
