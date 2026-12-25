@@ -1,0 +1,36 @@
+venue,sports,tag,url,lat,lon,n_sessions,first_session,last_session,zone
+Aquatics Centre,"Artistic Swimming, Diving, Water Polo",aquatics-centre,https://olympics.com/en/paris-2024/venues/aquatics-centre,48.9246,2.3578,65.0,2024-07-27 11:00:00,2024-08-10 21:23:00,Ile-de-France
+Bercy Arena,"Artistic Gymnastics, Basketball, Trampoline",bercy-arena,https://olympics.com/en/paris-2024/venues/bercy-arena,48.8389,2.3786,42.0,2024-07-27 11:00:00,2024-08-11 17:15:00,Ile-de-France
+Bordeaux Stadium,Football,bordeaux-stadium,https://olympics.com/en/paris-2024/venues/bordeaux-stadium,44.8975,-0.5617,7.0,2024-07-24 19:00:00,2024-08-02 22:45:00,Hors Ile-de-France
+Champ de Mars Arena,"Judo, Wrestling",champ-de-mars-arena,https://olympics.com/en/paris-2024/venues/champ-de-mars-arena,48.8546,2.296,786.0,2024-07-27 10:00:00,2024-08-11 13:50:00,Ile-de-France
+Château de Versailles,"Equestrian, Modern Pentathlon",chateau-de-versailles,https://olympics.com/en/paris-2024/venues/chateau-de-versailles,48.8049,2.1204,42.0,2024-07-27 09:30:00,2024-08-11 13:03:00,Ile-de-France
+Chateauroux Shooting Centre,Shooting,chateauroux-shooting-centre,https://olympics.com/en/paris-2024/venues/chateauroux-shooting-centre,46.8506,1.7245,54.0,2024-07-26 09:00:00,2024-08-05 15:30:00,Hors Ile-de-France
+Eiffel Tower Stadium,Beach Volleyball,eiffel-tower-stadium,https://olympics.com/en/paris-2024/venues/eiffel-tower-stadium,48.856,2.2985,108.0,2024-07-27 14:00:00,2024-08-10 23:20:00,Ile-de-France
+Elancourt Hill,Cycling Mountain Bike,elancourt-hill,https://olympics.com/en/paris-2024/venues/elancourt-hill,48.778,1.961,2.0,2024-07-28 14:10:00,2024-07-29 15:40:00,Ile-de-France
+Geoffroy-Guichard Stadium,Football,geoffroy-guichard-stadium,https://olympics.com/en/paris-2024/venues/geoffroy-guichard-stadium,45.4608,4.3903,6.0,2024-07-24 15:00:00,2024-07-31 20:45:00,Hors Ile-de-France
+Grand Palais,"Fencing, Taekwondo",grand-palais,https://olympics.com/en/paris-2024/venues/grand-palais,48.8661,2.3125,442.0,2024-07-27 10:00:00,2024-08-10 21:52:00,Ile-de-France
+Hôtel de Ville,Athletics,hotel-de-ville,https://olympics.com/en/paris-2024/venues/hotel-de-ville,48.8566,2.3522,,,,Ile-de-France
+Invalides,"Archery, Athletics, Cycling Road",invalides,https://olympics.com/en/paris-2024/venues/invalides,48.8567,2.3126,172.0,2024-07-25 09:30:00,2024-08-11 11:15:00,Ile-de-France
+La Beaujoire Stadium,Football,la-beaujoire-stadium,https://olympics.com/en/paris-2024/venues/la-beaujoire-stadium,47.2559,-1.5253,8.0,2024-07-24 17:00:00,2024-08-08 18:45:00,Hors Ile-de-France
+La Concorde,"3x3 Basketball, Breaking, Cycling BMX Freestyle, Skateboarding",la-concorde,https://olympics.com/en/paris-2024/venues/la-concorde,48.8656,2.3212,145.0,2024-07-28 12:00:00,2024-08-10 21:38:10,Ile-de-France
+Le Bourget Sport Climbing Venue,Sport Climbing,le-bourget-climbing-venue,https://olympics.com/en/paris-2024/venues/le-bourget-climbing-venue,48.947,2.426,18.0,2024-08-05 10:00:00,2024-08-10 13:20:00,Ile-de-France
+Golf National,Golf,le-golf-national,https://olympics.com/en/paris-2024/venues/le-golf-national,48.7536,2.075,8.0,2024-08-01 09:00:00,2024-08-10 18:00:00,Ile-de-France
+Lyon Stadium,Football,lyon-stadium,https://olympics.com/en/paris-2024/venues/lyon-stadium,45.7653,4.9822,11.0,2024-07-24 19:00:00,2024-08-09 16:45:00,Hors Ile-de-France
+Marseille Marina,Sailing,marseille-marina,https://olympics.com/en/paris-2024/venues/marseille-marina,43.2751,5.36,123.0,2024-07-28 12:35:00,2024-08-09 12:28:00,Hors Ile-de-France
+Marseille Stadium,Football,marseille-stadium,https://olympics.com/en/paris-2024/venues/marseille-stadium,43.2698,5.3959,10.0,2024-07-24 21:00:00,2024-08-06 22:45:00,Hors Ile-de-France
+Nice Stadium,Football,nice-stadium,https://olympics.com/en/paris-2024/venues/nice-stadium,43.705,7.1926,6.0,2024-07-24 17:00:00,2024-07-31 22:45:00,Hors Ile-de-France
+North Paris Arena,"Boxing, Modern Pentathlon",north-paris-arena,https://olympics.com/en/paris-2024/venues/north-paris-arena,48.9667,2.5167,210.0,2024-07-27 15:30:00,2024-08-08 17:30:00,Ile-de-France
+Parc des Princes,Football,parc-des-princes,https://olympics.com/en/paris-2024/venues/parc-des-princes,48.8414,2.253,10.0,2024-07-24 15:00:00,2024-08-10 18:45:00,Ile-de-France
+Paris La Defense Arena,"Swimming, Water Polo",paris-la-defense-arena,https://olympics.com/en/paris-2024/venues/paris-la-defense-arena,48.8958,2.2297,121.0,2024-07-27 11:00:00,2024-08-11 15:25:00,Ile-de-France
+Pierre Mauroy Stadium,"Basketball, Handball",pierre-mauroy-stadium,https://olympics.com/en/paris-2024/venues/pierre-mauroy-stadium,50.6119,3.1305,52.0,2024-07-27 11:00:00,2024-08-11 15:30:00,Hors Ile-de-France
+Pont Alexandre III,"Cycling Road, Marathon Swimming, Triathlon",pont-alexandre-iii,https://olympics.com/en/paris-2024/venues/pont-alexandre-iii,48.8638,2.3137,7.0,2024-07-27 14:30:00,2024-08-09 09:50:00,Ile-de-France
+Porte de La Chapelle Arena,"Badminton, Rhythmic Gymnastics",porte-de-la-chapelle-arena,https://olympics.com/en/paris-2024/venues/porte-de-la-chapelle-arena,48.8985,2.359,208.0,2024-07-27 08:30:00,2024-08-10 15:26:00,Ile-de-France
+Stade Roland-Garros,"Boxing, Tennis",roland-garros-stadium,https://olympics.com/en/paris-2024/venues/roland-garros-stadium,48.847,2.254,235.0,2024-07-27 12:00:00,2024-08-10 23:02:00,Ile-de-France
+Saint-Quentin-en-Yvelines BMX Stadium,Cycling BMX Racing,saint-quentin-en-yvelines-bmx-stadium,https://olympics.com/en/paris-2024/venues/saint-quentin-en-yvelines-bmx-stadium,48.7868,2.0278,16.0,2024-08-01 20:00:00,2024-08-02 22:00:00,Ile-de-France
+Saint-Quentin-en-Yvelines Velodrome,Cycling Track,saint-quentin-en-yvelines-velodrome,https://olympics.com/en/paris-2024/venues/saint-quentin-en-yvelines-velodrome,48.7875,2.0288,77.0,2024-08-05 17:00:00,2024-08-11 14:28:00,Ile-de-France
+South Paris Arena,"Handball, Table Tennis, Volleyball, Weightlifting",south-paris-arena,https://olympics.com/en/paris-2024/venues/south-paris-arena,48.8325,2.287,304.0,2024-07-25 09:00:00,2024-08-11 15:15:00,Ile-de-France
+Stade de France,"Athletics, Rugby Sevens",stade-de-france,https://olympics.com/en/paris-2024/venues/stade-de-france,48.9245,2.3601,202.0,2024-07-24 15:30:00,2024-08-10 21:18:00,Ile-de-France
+"Teahupo'o, Tahiti",Surfing,teahupo-o-tahiti,https://olympics.com/en/paris-2024/venues/teahupo-o-tahiti,-17.8467,-149.2662,64.0,2024-07-27 19:00:00,2024-08-06 03:32:00,Hors Ile-de-France
+Trocadéro,"Athletics, Cycling Road",trocadero,https://olympics.com/en/paris-2024/venues/trocadero,48.8616,2.2875,5.0,2024-08-01 08:00:00,2024-08-07 10:40:00,Ile-de-France
+Vaires-sur-Marne Nautical Stadium,"Canoe Slalom, Canoe Sprint, Rowing",vaires-sur-marne-nautical-stadium,https://olympics.com/en/paris-2024/venues/vaires-sur-marne-nautical-stadium,48.863,2.653,181.0,2024-07-27 09:00:00,2024-08-10 13:57:00,Ile-de-France
+Yves-du-Manoir Stadium,Hockey,yves-du-manoir-stadium,https://olympics.com/en/paris-2024/venues/yves-du-manoir-stadium,48.9318,2.2495,76.0,2024-07-27 10:00:00,2024-08-09 22:10:00,Ile-de-France
